@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Media Webpage (Real Files)</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .img-center { display: block; margin: 20px auto; width: 320px; border-radius: 8px; }
+    .img-left { float: left; margin: 20px; width: 240px; border-radius: 8px; }
+    .img-right { float: right; margin: 20px; width: 240px; border-radius: 8px; }
+    section { margin-bottom: 40px; }
+  </style>
+</head>
+<body>
+  <h1>Image, Audio & Video (Real Files)</h1>
+
+  <!-- Clickable Center-Aligned Image Linking to Google -->
+  <section>
+    <h2>Clickable Center Image</h2>
+    <a href="https://www.google.com" target="_blank">
+      <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d" alt="Sample Real Image" class="img-center" />
+    </a>
+  </section>
+
+  <!-- Audio with controls (real audio) -->
+  <section>
+    <h2>Audio Player</h2>
+    <audio controls>
+      <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+      Your browser does not support the audio tag.
+    </audio>
+  </section>
+
+  <!-- Video with controls (real video) -->
+  <section>
+    <h2>Video Player</h2>
+    <video width="400" controls>
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- Extra: Left & Right Aligned Images -->
+  <section>
+    <h2>Left & Right Alignment Example</h2>
+
+    <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" class="img-left" alt="Left Aligned Image" />
+    <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce" class="img-right" alt="Right Aligned Image" />
+
+    <p>
+      This paragraph shows how text flows around the left and right aligned images. You can replace these images with your own real images.
+    </p>
+  </section>
+
+</body>
+</html>
+  
